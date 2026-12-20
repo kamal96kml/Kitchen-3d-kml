@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Wall cabinet -->
+    <path android:fillColor="#0A7182" android:pathData="M30,28h48v22h-48z" />
+    <path android:fillColor="#F2F0EB" android:pathData="M53,30h2v18h-2z" />
+    <!-- Worktop -->
+    <path android:fillColor="#26262A" android:pathData="M26,60h56v5h-56z" />
+    <!-- Base cabinet -->
+    <path android:fillColor="#0A7182" android:pathData="M28,65h52v22h-52z" />
+    <path android:fillColor="#F2F0EB" android:pathData="M53,67h2v18h-2z" />
+</vector>
